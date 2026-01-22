@@ -1,0 +1,12 @@
+## Visual Studio
+.vs/
+bin/
+obj/
+
+## Build
+*.dll
+*.exe
+
+## User files
+*.user
+*.suo
